@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velanube | Automation, cloud and AI consulting</title>
+<link rel="icon" href="velanube-icon.svg" type="image/svg+xml">
+<meta name="description" content="Velanube: consultants in automation, cloud and AI for micro and mid-sized companies. We build new solutions and improve the ones you already have.">
+<meta name="theme-color" content="#0a5ce6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Velanube">
+<meta property="og:title" content="Automation, cloud and AI consulting">
+<meta property="og:description" content="Velanube: consultants in automation, cloud and AI for micro and mid-sized companies. We build new solutions and improve the ones you already have.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#081226);--ink:light-dark(#0b1b3a,#f2f7ff);--soft:light-dark(#4a5a78,#aebcd6);--line:light-dark(#d7e2f3,#26375a);
+--card:light-dark(#fff,#101e3a);--sky:light-dark(#e6f5ff,#0c1a35);--blue:#0a5ce6;--link:light-dark(#0a5ce6,#6db3ff);
+--cyan:#1fd0ff;--pink:#ff4f8b;--sun:#ffc83d;--ease:cubic-bezier(.05,.7,.1,1);
+--sh1:0 2px 6px light-dark(#0b3a8a14,#0006),0 14px 34px light-dark(#0b3a8a1a,#0006);--sh2:0 6px 14px light-dark(#0b3a8a1f,#0008),0 30px 60px light-dark(#0b3a8a33,#0009)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,fieldset{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+h1,h2,h3{line-height:1.08;letter-spacing:-.022em;text-wrap:balance;font-weight:700}
+h1{font-size:clamp(36px,4.6vw,64px)}
+h2{font-size:clamp(32px,3.8vw,50px)}
+h3{font-size:27px}
+a{color:var(--link);text-underline-offset:4px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.band{padding:clamp(60px,8vw,116px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.lead{font-size:clamp(17px,1.5vw,20px);max-width:36em;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:10px;background:var(--blue);color:#fff;border:0;font-weight:650;text-decoration:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px #0a5ce655}
+.btn svg{width:18px;transition:transform .2s}.btn:hover svg{transform:translateX(5px)}
+.ico{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.w{display:inline-block}
+
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.mark{color:var(--ink);line-height:0}.mark svg{width:176px;height:44px}
+nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px)}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--ink);background:linear-gradient(90deg,var(--blue),var(--cyan)) 0 82%/0 3px no-repeat;transition:background-size .3s var(--ease)}
+nav a:hover{background-size:100% 3px}
+
+/* hero */
+.hero{background:radial-gradient(60% 80% at 92% 8%,#12b9ee,transparent 70%),radial-gradient(50% 70% at 72% 108%,#5b3df0,transparent 72%),linear-gradient(115deg,#0647c4,#0a63ee);color:#fff;padding:clamp(28px,3vw,44px) max(5vw,20px) 0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(20px,3vw,48px);align-items:center}
+.hero .lead{margin:22px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn{background:#fff;color:#0647c4}.hero .btn:hover{box-shadow:0 14px 30px #00205a66}
+.hero .btn.alt{background:#ffffff1f;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffffb0}
+#stage{position:relative}
+#stage>svg{display:block;width:100%;height:auto;overflow:visible}
+.pop{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;color:#0b1b3a;border-radius:14px;padding:10px 16px 10px 10px;box-shadow:0 18px 40px #00205a59;font-size:15px;line-height:1.25;font-weight:650}
+.pop small{display:block;font-size:13px;font-weight:500;color:#4a5a78}
+.pop i{width:36px;height:36px;flex:none;border-radius:10px;display:grid;place-items:center;color:#fff}.pop i svg{width:21px}
+#p0{left:0;top:15%}#p1{right:0;bottom:7%}#p2{left:0;bottom:7%}
+#pause{position:absolute;right:0;top:0;width:44px;height:44px;border:0;border-radius:50%;background:#ffffff26;color:#fff;cursor:pointer;padding:0}
+#pause svg{display:block;width:16px;margin:auto}#pause .b,.still #pause .a{display:none}.still #pause .b{display:block}
+.beats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:20px}
+.beats button{position:relative;text-align:left;background:none;border:0;padding:18px 0 24px;cursor:pointer;color:#fff;transition:transform .2s var(--ease)}
+.beats button:hover{transform:translateY(-4px)}
+.beats b{display:block;font-size:19px}.beats span{font-size:16px;color:#e3f0ff}
+.beats button::before,.beats u{content:"";position:absolute;left:0;right:0;top:0;height:4px;border-radius:4px;background:#ffffff47}
+.beats u{background:var(--sun);transform:scaleX(0);transform-origin:left}
+
+/* hover cards, after Pimp my deck: lift, tilt, spotlight, icon redraw */
+.card{--gx:50%;--gy:0%;position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh1);overflow:hidden;transition:transform .18s cubic-bezier(.2,0,0,1),box-shadow .18s,border-color .18s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--gx) var(--gy),color-mix(in srgb,var(--c) 22%,transparent),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card>*{position:relative}
+.card.hot{transform:translateY(-8px);box-shadow:var(--sh2);border-color:var(--c)}
+.card.hot::before{opacity:1}
+
+.top{display:flex;flex-wrap:wrap;gap:26px 48px;align-items:end;justify-content:space-between;margin-bottom:clamp(30px,4vw,52px)}
+.top .lead{margin-top:14px;color:var(--soft)}
+#services,#team{background:linear-gradient(var(--sky),var(--bg) 60%)}
+.pick{display:flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:5px;box-shadow:var(--sh1)}
+.pick label{display:flex;align-items:center;min-height:46px;padding:6px 18px;font-weight:650;border-radius:10px;cursor:pointer;position:relative;line-height:1.2;transition:background .25s,color .25s}
+.pick input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.pick label:has(:checked){background:var(--blue);color:#fff}
+.pick label:has(:focus-visible){outline:3px solid var(--cyan);outline-offset:3px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.svc{padding:30px 28px 26px;color:var(--ink)}
+.svc::after{content:"";position:absolute;z-index:0;left:58px;top:60px;width:10px;height:10px;border-radius:50%;background:var(--c);transform:scale(0);transition:transform .55s var(--ease)}
+.svc.hot::after{transform:scale(170)}
+.svc>*{z-index:1;transition:color .25s}
+.svc .tile{width:66px;height:66px;border-radius:18px;display:grid;place-items:center;background:var(--c);color:#fff;transition:background .25s,color .25s}
+.tile svg{width:36px}
+.svc.hot .tile{background:#fff;color:var(--c)}
+.svc h3{margin:24px 0 12px}
+.svc p{color:var(--soft)}
+.svc ul{margin-top:20px}
+.svc li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-weight:550;line-height:1.4;transition:border-color .25s}
+.svc li svg{width:18px;flex:none;color:var(--c);transition:color .25s}
+.svc.hot,.svc.hot p{color:#fff}.svc.hot li{border-color:#ffffff59}.svc.hot li svg{color:#fff}
+.better,#services:has(#improve:checked) .new{display:none}
+#services:has(#improve:checked) .better{display:block}
+
+/* process line fills to the hovered step */
+#process{background:linear-gradient(115deg,#0647c4,#0a63ee 60%,#0c9fdc);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.track{position:relative;margin-top:clamp(36px,4.5vw,60px)}
+.rail{position:absolute;left:32px;right:calc(25% - 38px);top:30px;height:5px;border-radius:5px;background:#ffffff40}
+.rail::after{content:"";position:absolute;inset:0;border-radius:5px;background:var(--sun);transform:scaleX(var(--f,1));transform-origin:left;transition:transform .7s var(--ease)}
+.steps li{position:relative;cursor:default}
+.steps .dot{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#0b3fae;border:3px solid #ffffff80;transition:background .3s,color .3s,transform .3s var(--ease),border-color .3s}
+.dot svg{width:28px}
+.steps .on .dot{background:var(--sun);border-color:var(--sun);color:#0b1b3a}
+.steps .hot .dot{transform:scale(1.14)}
+.steps h3{font-size:23px;margin:20px 0 8px}
+.steps p{color:#e9f3ff}
+
+/* team */
+.cv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-bottom:28px}
+.cv:last-child{margin:0}
+.who{background:linear-gradient(150deg,var(--c),var(--d));color:#fff;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.face{width:132px;height:132px;border-radius:30px;background:#ffffff29;box-shadow:inset 0 0 0 2px #ffffff70;display:grid;place-items:center;font-size:54px;font-weight:750;letter-spacing:-.03em;margin-bottom:auto;transition:transform .4s var(--ease);overflow:hidden}
+.face img{width:100%;height:100%;object-fit:cover}
+.hot .face{transform:scale(1.07) rotate(-3deg)}
+.who h3{font-size:clamp(28px,3vw,38px);margin-top:26px}
+.role{font-weight:650;font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tags li{background:#ffffff2e;border-radius:99px;padding:5px 14px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
+.tags li:hover{background:#fff;color:#0b1b3a}
+.facts{padding:clamp(22px,3vw,40px)}
+.facts h4{font-size:18px;margin-bottom:8px}
+.work{margin:0 -14px 22px}
+.work a{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:14px;color:var(--ink);text-decoration:none;transition:background .18s,transform .18s cubic-bezier(.2,0,0,1)}
+.work a.hot{background:color-mix(in srgb,var(--c) 13%,transparent);transform:translateX(8px)}
+.work i{width:46px;height:46px;flex:none;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent);color:light-dark(var(--c),#fff);transition:background .2s,color .2s}
+.work .hot i{background:var(--c);color:#fff}
+.work i svg{width:24px}.work b{display:block}.work span span{color:var(--soft);display:block;line-height:1.4;font-size:16px}
+.facts dl{display:grid;grid-template-columns:104px minmax(0,1fr);gap:9px 16px}
+.facts dt{font-weight:650}
+
+/* contact */
+#contact{background:radial-gradient(60% 90% at 4% 100%,#0a63ee,transparent 70%),radial-gradient(50% 80% at 100% 0,#5b3df0,transparent 70%),#071a44;color:#fff}
+.talk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,96px)}
+.talk .lead{margin:18px 0 26px;color:#dbe9ff}
+.talk dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #ffffff40}
+.talk dt{font-weight:650}.talk a{color:#fff}
+form{background:var(--card);color:var(--ink);padding:clamp(22px,3vw,40px);border-radius:22px;box-shadow:0 30px 70px #0006;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+form label{font-weight:650;font-size:16px}
+form .full{grid-column:1/-1}
+form input,select,textarea{display:block;width:100%;min-height:50px;margin-top:6px;padding:11px 14px;font:17px Figtree,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid light-dark(#7d8eae,#6d80a6);border-radius:10px;transition:border-color .18s,box-shadow .18s}
+form input:hover,select:hover,textarea:hover{border-color:var(--link)}
+form :is(input,select,textarea):focus{outline:0;border-color:var(--link);box-shadow:0 0 0 4px #1fd0ff59}
+#said{font-weight:600}#said:empty{display:none}
+footer{padding:26px max(5vw,20px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center}
+
+@media(max-width:900px){
+.duo,.talk,.cv{grid-template-columns:minmax(0,1fr)}
+#stage{max-width:600px;width:100%;margin:auto}
+.three{grid-template-columns:minmax(0,1fr)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}.rail{display:none}
+.face{width:104px;height:104px;font-size:42px}
+}
+@media(max-width:600px){
+header .in{flex-wrap:wrap;gap:0;padding-top:10px}header .mark{width:100%}header .mark svg{width:152px;height:38px}
+nav{width:100%;justify-content:space-between;gap:8px}nav a{font-size:16px}
+html{scroll-padding-top:86px}
+.acts .btn,form .btn{width:100%}
+.beats{gap:0 12px}.beats span{display:none}.beats b{font-size:16px}
+.pop{font-size:14px;padding:8px 12px 8px 8px}
+.pick{width:100%}.pick label{flex:1;padding:6px 12px}
+form{grid-template-columns:minmax(0,1fr)}
+.facts dl,.talk dl div{grid-template-columns:88px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}#pause{display:none}.beats u{transform:none}}
+</style>
+<script src="gsap.min.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><linearGradient id="v1" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0a3fb8"/><stop offset="1" stop-color="#1f9dff"/></linearGradient><linearGradient id="v2" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ff4f8b"/><stop offset="1" stop-color="#ffc83d"/></linearGradient><linearGradient id="v3" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0a5ce6"/><stop offset="1" stop-color="#1fd0ff"/></linearGradient></defs>
+<symbol id="logo" viewBox="0 0 384 96"><path fill="url(#v1)" d="M50 4C74 18 84 38 82 58 72 54 61 54 50 58Z"/><path fill="url(#v2)" d="M44 18V57C35 53 26 53 17 56 20 40 29 26 44 18Z"/><path fill="url(#v3)" d="M20 92A14 14 0 0 1 18.500 64.100 19 19 0 0 1 49 68 15 15 0 0 1 73 67 13 13 0 0 1 78 92Z"/><path fill="currentColor" d="M130.38 69 112.52 24.2H121.89L135.14 58.61L148.31 24.2H157.71L139.9 69ZM175.04 69.77Q170.3 69.77 166.66 67.62Q163.01 65.48 160.93 61.7Q158.85 57.93 158.85 53Q158.85 48.07 160.99 44.3Q163.14 40.52 166.88 38.38Q170.62 36.23 175.49 36.23Q179.71 36.23 183.26 38.44Q186.82 40.65 188.96 44.9Q191.1 49.16 191.1 55.24H167.68Q168 58.44 170.43 60.33Q172.86 62.22 175.94 62.22Q178.56 62.22 180.22 61.1Q181.89 59.98 182.78 58.18L190.34 61.13Q188.99 63.82 186.85 65.77Q184.7 67.72 181.76 68.74Q178.82 69.77 175.04 69.77ZM168.13 48.97H181.95Q181.76 46.98 180.67 45.77Q179.58 44.55 178.11 43.98Q176.64 43.4 175.23 43.4Q173.89 43.4 172.32 43.94Q170.75 44.49 169.57 45.7Q168.38 46.92 168.13 48.97ZM194.75 69V24.2H203.2V69ZM219.58 69.77Q213.82 69.77 210.66 67.21Q207.49 64.65 207.49 59.98Q207.49 54.86 210.91 52.26Q214.34 49.67 220.54 49.67H228.1Q227.65 46.73 226.24 45.16Q224.83 43.59 222.21 43.59Q220.16 43.59 218.5 44.49Q216.83 45.38 215.68 47.24L208.26 44.68Q209.15 42.63 210.88 40.68Q212.61 38.73 215.39 37.48Q218.18 36.23 222.21 36.23Q227.07 36.23 230.3 38.09Q233.54 39.94 235.1 43.3Q236.67 46.66 236.61 51.27L236.42 69H228.54L228.42 65.29Q227.2 67.46 224.99 68.62Q222.78 69.77 219.58 69.77ZM220.99 62.73Q223.04 62.73 224.7 61.77Q226.37 60.81 227.33 59.27Q228.29 57.74 228.29 56.07V55.94H223.49Q219.33 55.94 217.73 56.94Q216.13 57.93 216.13 59.72Q216.13 61.13 217.41 61.93Q218.69 62.73 220.99 62.73ZM242.05 69V37H250.01L250.36 41.34Q251.92 38.87 254.31 37.55Q256.7 36.23 259.75 36.23Q263.58 36.23 266.25 37.77Q268.93 39.32 270.33 42.54Q271.73 45.77 271.71 50.88V69H263.26V52.62Q263.26 49.38 262.51 47.57Q261.76 45.76 260.42 44.97Q259.08 44.19 257.28 44.16Q254 44.08 252.25 46.15Q250.5 48.23 250.5 52.21V69ZM288.5 69.77Q284.7 69.77 282.02 68.23Q279.35 66.68 277.95 63.44Q276.54 60.21 276.54 55.12V37H284.99V53.38Q284.99 56.58 285.74 58.41Q286.49 60.24 287.84 61.03Q289.19 61.81 290.97 61.84Q294.25 61.88 296 59.81Q297.75 57.74 297.75 53.79V37H306.2V69H298.24L297.89 64.66Q296.33 67.11 293.94 68.44Q291.55 69.77 288.5 69.77ZM330.29 69.77Q327.07 69.77 324.61 68.39Q322.15 67.02 320.52 64.48L320.22 69H312.19V24.2H320.64V41.33Q322.27 38.87 324.68 37.55Q327.1 36.23 330.29 36.23Q334.71 36.23 337.95 38.28Q341.2 40.33 342.98 44.08Q344.76 47.84 344.76 53Q344.76 58.09 342.98 61.88Q341.2 65.67 337.95 67.72Q334.71 69.77 330.29 69.77ZM328.14 62.01Q330.43 62.01 332.18 60.85Q333.94 59.69 334.97 57.66Q336 55.63 336 53Q336 50.36 335.01 48.34Q334.02 46.31 332.26 45.17Q330.49 44.03 328.2 44.03Q326 44.03 324.28 45.17Q322.57 46.31 321.6 48.34Q320.64 50.37 320.64 53Q320.64 55.64 321.6 57.67Q322.56 59.71 324.25 60.86Q325.95 62.01 328.14 62.01ZM363.52 69.77Q358.78 69.77 355.14 67.62Q351.49 65.48 349.41 61.7Q347.33 57.93 347.33 53Q347.33 48.07 349.47 44.3Q351.62 40.52 355.36 38.38Q359.1 36.23 363.97 36.23Q368.19 36.23 371.74 38.44Q375.3 40.65 377.44 44.9Q379.58 49.16 379.58 55.24H356.16Q356.48 58.44 358.91 60.33Q361.34 62.22 364.42 62.22Q367.04 62.22 368.7 61.1Q370.37 59.98 371.26 58.18L378.82 61.13Q377.47 63.82 375.33 65.77Q373.18 67.72 370.24 68.74Q367.3 69.77 363.52 69.77ZM356.61 48.97H370.43Q370.24 46.98 369.15 45.77Q368.06 44.55 366.59 43.98Q365.12 43.4 363.71 43.4Q362.37 43.4 360.8 43.94Q359.23 44.49 358.05 45.7Q356.86 46.92 356.61 48.97Z"/></symbol>
+<!-- icons: Lucide, ISC licence -->
+<symbol id="i-flow" viewBox="0 0 24 24"><rect pathLength="1" x="3" y="3" width="8" height="8" rx="2"/><path pathLength="1" d="M7 11v4a2 2 0 0 0 2 2h4"/><rect pathLength="1" x="13" y="13" width="8" height="8" rx="2"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path pathLength="1" d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path pathLength="1" d="M12 3l1.9 5.6a2 2 0 0 0 1.3 1.3L21 12l-5.8 2.1a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.6a2 2 0 0 0-1.3-1.3L3 12l5.8-2.1a2 2 0 0 0 1.3-1.3z"/><path pathLength="1" d="M19 3v4M21 5h-4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path pathLength="1" d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path pathLength="1" d="M5 12h14M12 5l7 7-7 7"/></symbol>
+<symbol id="i-talk" viewBox="0 0 24 24"><path pathLength="1" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path pathLength="1" d="M8 8h8M8 12h5"/></symbol>
+<symbol id="i-plan" viewBox="0 0 24 24"><rect pathLength="1" x="4" y="4" width="16" height="18" rx="2"/><path pathLength="1" d="M9 2h6v4H9zM8 12h8M8 16h5"/></symbol>
+<symbol id="i-build" viewBox="0 0 24 24"><path pathLength="1" d="m21 8-9-5-9 5v8l9 5 9-5z"/><path pathLength="1" d="m3 8 9 5 9-5M12 13v8"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle pathLength="1" cx="12" cy="12" r="10"/><circle pathLength="1" cx="12" cy="12" r="4"/><path pathLength="1" d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path pathLength="1" d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.500 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.500-1.200 6.200-2.700a1.200 1.200 0 0 1 1.600 0C14.500 3.800 17 5 19 5a1 1 0 0 1 1 1z"/><path pathLength="1" d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect pathLength="1" x="2" y="5" width="20" height="14" rx="2"/><path pathLength="1" d="M2 10h20M6 15h4"/></symbol>
+<symbol id="i-deck" viewBox="0 0 24 24"><path pathLength="1" d="M2 3h20M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3M7 21l5-5 5 5"/></symbol>
+</svg>
+
+<header><div class="in">
+<a class="mark" href="#top" aria-label="Velanube, home"><svg viewBox="0 0 384 96" aria-hidden="true"><use href="#logo"/></svg></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#process">Process</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="in">
+<div class="duo">
+<div><h1 data-words>Automation, cloud and AI for companies without a big IT team</h1>
+<p class="lead">Velanube is a team of consultants who work directly with micro and mid-sized companies. We build new solutions, and we improve the ones you already have.</p>
+<div class="acts"><a class="btn" href="#contact">Talk to us <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn alt" href="#team">Meet the team</a></div></div>
+<div id="stage">
+<svg id="art" viewBox="0 0 680 590" role="img" aria-label="A small platform where documents travel into an AI chip, results go to a shop, servers send data up to a cloud and a bar chart grows."></svg>
+<div class="pop" id="p0"><i style="background:#cf4310"><svg class="ico"><use href="#i-flow"/></svg></i><span>Invoices filed<small>No typing needed</small></span></div>
+<div class="pop" id="p1"><i style="background:#7a35e8"><svg class="ico"><use href="#i-spark"/></svg></i><span>Reply drafted<small>Ready for your review</small></span></div>
+<div class="pop" id="p2"><i style="background:#0a5ce6"><svg class="ico"><use href="#i-cloud"/></svg></i><span>Backup complete<small>Stored in the cloud</small></span></div>
+<button id="pause" type="button" aria-label="Pause animation"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path class="a" d="M4 2h4v16H4zM12 2h4v16h-4z"/><path class="b" d="M4 1l14 9-14 9z"/></svg></button>
+</div>
+</div>
+<div class="beats" id="beats"><button type="button"><u></u><b>Automation</b><span>Repeated work runs on its own</span></button><button type="button"><u></u><b>AI</b><span>Reads, sorts and drafts for you</span></button><button type="button"><u></u><b>Cloud</b><span>Safe, backed up, easy to grow</span></button></div>
+</div></section>
+
+<section class="band" id="services"><div class="in">
+<div class="top">
+<div><h2 data-words>What we offer</h2><p class="lead">Choose your starting point to see typical work in each area.</p></div>
+<fieldset class="pick" aria-label="Your starting point"><label><input type="radio" name="start" id="fresh" checked>Build something new</label><label><input type="radio" name="start" id="improve">Improve what we have</label></fieldset>
+</div>
+<div class="three">
+<article class="card svc" data-hover="tilt draw" style="--c:#cf4310"><div class="tile"><svg class="ico"><use href="#i-flow"/></svg></div><h3>Automation</h3><p>Repeated tasks such as typing in orders, chasing invoices or building the weekly report can run on their own, so your people do the work that needs them.</p>
+<ul class="new"><li>Order, invoice and document workflows</li><li>Connections between the apps you use</li><li>Scheduled reports and alerts</li></ul>
+<ul class="better"><li>Fixing automations that break or stall</li><li>Replacing spreadsheet and copy-paste steps</li><li>Adding checks, logs and error alerts</li></ul></article>
+<article class="card svc" data-hover="tilt draw" style="--c:#0a5ce6"><div class="tile"><svg class="ico"><use href="#i-cloud"/></svg></div><h3>Cloud</h3><p>Your systems and data in a place that is backed up, secured and reachable from anywhere, sized for what your company really uses.</p>
+<ul class="new"><li>Cloud setup for apps, files and data</li><li>Websites, portals and internal tools</li><li>Backups, access control and monitoring</li></ul>
+<ul class="better"><li>Moving from office servers to the cloud</li><li>Reviewing and reducing monthly costs</li><li>Closing security and backup gaps</li></ul></article>
+<article class="card svc" data-hover="tilt draw" style="--c:#7a35e8"><div class="tile"><svg class="ico"><use href="#i-spark"/></svg></div><h3>AI</h3><p>Tools that read, sort, draft and answer using your own information, with a person in charge of the decisions that matter.</p>
+<ul class="new"><li>Assistants that answer from your documents</li><li>Reading data out of emails and PDFs</li><li>Drafting replies, quotes and summaries</li></ul>
+<ul class="better"><li>Adding AI to software you already run</li><li>Testing and raising answer quality</li><li>Controlling usage costs and data access</li></ul></article>
+</div></div></section>
+
+<section class="band" id="process"><div class="in">
+<h2 data-words>How we work with you</h2>
+<div class="track"><div class="rail"></div><ol class="steps" id="steps">
+<li class="on" data-hover="step draw"><div class="dot"><svg class="ico"><use href="#i-talk"/></svg></div><h3>Talk</h3><p>You explain how the work happens today and what gets in the way.</p></li>
+<li class="on" data-hover="step draw"><div class="dot"><svg class="ico"><use href="#i-plan"/></svg></div><h3>Plan</h3><p>We agree the scope, the price and how we will both know it worked.</p></li>
+<li class="on" data-hover="step draw"><div class="dot"><svg class="ico"><use href="#i-build"/></svg></div><h3>Build</h3><p>We deliver in small pieces that you can try and correct as we go.</p></li>
+<li class="on" data-hover="step draw"><div class="dot"><svg class="ico"><use href="#i-help"/></svg></div><h3>Support</h3><p>We hand it over, show your team how to use it and stay reachable.</p></li>
+</ol></div></div></section>
+
+<section class="band" id="team"><div class="in">
+<div class="top"><div><h2 data-words>The consultants you will work with</h2></div></div>
+<article class="card cv" data-hover="spot" style="--c:#7a35e8;--d:#0a5ce6">
+<div class="who"><div class="face" aria-hidden="true">BO</div><h3>Brandon Ortiz</h3><p class="role">AI Senior Software Engineer, security specialist</p><p>Builds software with AI and works on keeping it secure, from the prompts people type to the cloud it runs on.</p><ul class="tags"><li>AI</li><li>Security</li><li>Python</li><li>Terraform</li><li>AWS</li></ul></div>
+<div class="facts"><h4>Public projects</h4><ul class="work">
+<li><a data-hover="draw" href="https://github.com/bran-dort-99/prompt-security-assistant"><i><svg class="ico"><use href="#i-shield"/></svg></i><span><b>AI prompt security assistant</b><span>Checks suspicious prompts, explains the type of attack and recommends protections.</span></span></a></li>
+<li><a data-hover="draw" href="https://github.com/bran-dort-99/yuno-challenge-devsecops"><i><svg class="ico"><use href="#i-card"/></svg></i><span><b>Secure payment infrastructure</b><span>A challenge project: hardened AWS setup for card data, with automated security scans.</span></span></a></li>
+<li><a data-hover="draw" href="https://github.com/bran-dort-99/pimp-my-deck"><i><svg class="ico"><use href="#i-deck"/></svg></i><span><b>Pimp my deck</b><span>Agent skills that turn an idea into diagrams, interactive slides and short videos.</span></span></a></li></ul>
+<dl><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/brandon-daniel-ortiz-perez">View profile</a></dd><dt>GitHub</dt><dd><a href="https://github.com/bran-dort-99">bran-dort-99</a></dd></dl></div>
+</article>
+<article class="card cv" data-hover="spot" style="--c:#0a5ce6;--d:#067a9e">
+<div class="who"><div class="face" aria-hidden="true">PM</div><h3>Pablo Martinez</h3><p class="role">Senior DevOps Engineer, CI/CD and scaling specialist</p><p>Works on the pipelines that test and release software automatically, and on systems that keep up as a company grows.</p><ul class="tags"><li>DevOps</li><li>CI/CD</li><li>Scaling</li></ul></div>
+<div class="facts"><h4>Background</h4><dl><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/pablomartinezdev">View profile</a></dd></dl></div>
+</article>
+</div></section>
+
+<section class="band" id="contact"><div class="in talk">
+<div><h2 data-words>Tell us what you want to build or fix</h2><p class="lead">Write to either of us on LinkedIn. Describe the task, the tools you use now and what you would like to change.</p>
+<dl><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/brandon-daniel-ortiz-perez">Brandon Ortiz</a><br><a href="https://www.linkedin.com/in/pablomartinezdev">Pablo Martinez</a></dd></div></dl></div>
+
+</div></section>
+</main>
+<footer><div class="in"><span class="mark"><svg viewBox="0 0 384 96" role="img" aria-label="Velanube"><use href="#logo"/></svg></span><span>Automation, cloud and AI consulting</span><a href="#top">Back to top</a></div></footer>
+
+<script src="scene.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
